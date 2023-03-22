@@ -2,6 +2,6 @@ Welcome to the G5 Scrum wiki!
 # Uporabniška dokumentacija
 
 ### **Kazalo:**
-[Prijava](Prijava)
-[Dodajanje projekta](Dodajanje Projekta)
+[Prijava](Prijava)\
+[Dodajanje projekta](Dodajanje_Projekta)
 
