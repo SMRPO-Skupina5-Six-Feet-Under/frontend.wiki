@@ -4,6 +4,6 @@ Welcome to the G5 Scrum wiki!
 ### **Kazalo:**
 [Prijava](Prijava)\
 [Dodajanje projekta](Dodajanje%20Projekta)\
-[Dodajanje uporabnikov](Dodajanje_uporabnikov)
+[Dodajanje uporabnikov](Dodajanje%20uporabnikov)
 
 
