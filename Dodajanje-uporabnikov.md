@@ -4,7 +4,7 @@
 
 Če kliknemo na gumb _Add new user_, se nam odpre novo okno, kamor lahko vpišemo podatke o uporabniku - _uporabniško ime_, _ime_, _priimek_, _E-naslov_, _geslo_, _ponovno geslo_ ter označimo, ali bo uporabnik _administrator_ ali ne. S klikom na gumb _Show password_ lahko razkrijemo geslo.
 
-![Users page - add new user](https://user-images.githubusercontent.com/61147812/227031246-93447836-e410-423e-9cb7-d8d27a21d2e4.png)
+![Users page - add new user](https://user-images.githubusercontent.com/61147812/228043286-95d7029e-bab8-482f-936f-a50a6e11b0e5.png)
 
 Če je bila zahteva uspešno izvedena, se bo okno zaprlo, nov uporabnik se bo prikazal v tabeli, ter se nam se bo v desnem zgornjem kotu prikazalo obvestilo, da je bil nov uporabnik uspešno dodan.
 
@@ -18,4 +18,5 @@
 Če smo pri dodajanju novega uporabnika vpisali geslo, ki je krajše od 12 znakov ali pa daljše od 128, se nam bo prikazalo obvestilo, da geslo ni pravilno. Če smo v polje _Retype password_ vpisali drugačno geslo, kot je v polju _Password_, se nam bo prikazalo obvestilo, da se gesli ne ujemata.
 
 ![Users page - add new user - password warning](https://user-images.githubusercontent.com/61147812/227032782-8426ea6b-b55f-48c4-9c78-3c58e9e8a7cd.png)
+![Users page - add new user - password match warning](https://user-images.githubusercontent.com/61147812/228043353-edb48aca-50e4-4e09-86f1-bb687496a2bd.png)
 
