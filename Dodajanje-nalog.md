@@ -2,7 +2,7 @@ Na pogledu sprint backlog lahko skrbnik metodologije ali razvijalec doda naloge 
 
 Najprej klikne na gumb za urejanje nalog na kartici zgodbe. Nato pa v pojavnem oknu dodaja nove oz. ureja / briše obstoječe naloge. Pri dodajanju je obvezno izpolniti opis ter časovno oceno, določitev člana pa je neobvezna.
 
-![image](https://user-images.githubusercontent.com/115535310/232524322-c5e2fe03-865d-45a7-9fc6-237ebb171fe8.png)
+![image](https://user-images.githubusercontent.com/115535310/232525685-23b65565-b838-4622-89a2-284265901eb9.png)
 
-![image](https://user-images.githubusercontent.com/115535310/232524363-700fe526-277b-4d82-b22f-806c00157270.png)
+![image](https://user-images.githubusercontent.com/115535310/232525738-9ebadc09-2bc5-47eb-a7d6-75e550ea0736.png)
 
