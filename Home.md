@@ -7,6 +7,7 @@ Welcome to the G5 Scrum wiki!
 [Dodajanje uporabnikov](Dodajanje%20uporabnikov)\
 [Uporabniške zgodbe](Uporabniške%20zgodbe)\
 [Sprint](Sprint)\
-[Spreminjanje lastnih uporabniških podatkov](Spreminjanje%20lastnih%20uporabniških%20podatkov)
+[Spreminjanje lastnih uporabniških podatkov](Spreminjanje%20lastnih%20uporabniških%20podatkov)\
+[Seznam nalog](Seznam%20nalog)\
 
 
