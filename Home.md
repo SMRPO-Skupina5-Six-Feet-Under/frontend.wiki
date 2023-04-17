@@ -10,6 +10,7 @@ Welcome to the G5 Scrum wiki!
 [Uporabniške zgodbe](Uporabniške%20zgodbe)\
 [Sprint](Sprint)\
 [Dodajanje zgodb v sprint](Dodajanje%20zgodb%20v%20sprint)\
+[Dodajanje nalog](Dodajanje%20nalog)\
 [Seznam nalog](Seznam%20nalog)
 
 
