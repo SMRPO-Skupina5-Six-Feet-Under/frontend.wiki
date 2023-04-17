@@ -12,6 +12,6 @@ Welcome to the G5 Scrum wiki!
 [Dodajanje zgodb v sprint](Dodajanje%20zgodb%20v%20sprint)\
 [Dodajanje nalog](Dodajanje%20nalog)\
 [Seznam nalog](Seznam%20nalog)\
-[Sprejemanje nalog](Sprejemanje%20nalog)
+[Sprejemanje in zavračanje nalog](Sprejemanje%20in%20zavračanja%20nalog)
 
 
