@@ -1,0 +1,3 @@
+Na pogledu sprint backlog lahko uporabnik potrdi njemu dodeljene taske ali tiste na katerih ni dodeljenega razvijalca - to stori s pritiskom na _Accept task_.
+Prav tako lahko zavrne njemu dodeljene naloge, da jih nato sprejme drug razvijalec - to stori s pritiskom na gumb _Decline task_. 
+Pri nalogah, ki so dodeljenje drugim osebam in jih te še niso sprejele se za status izpiše _Pending_. Pri nalogah, katere so sprejete pa se izpiše _Accepted_
