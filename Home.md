@@ -14,5 +14,5 @@ Welcome to the G5 Scrum wiki!
 [Dodajanje nalog](Dodajanje%20nalog)\
 [Seznam nalog](Seznam%20nalog)\
 [Sprejemanje in zavračanje nalog](Sprejemanje%20in%20zavračanje%20nalog)\
-[Objavljanje na projektnem zidu](Objavljanje%20na%20projektnem%20zidu)\
+[Objavljanje na projektnem zidu](Objavljanje%20na%20projektnem%20zidu)
 
