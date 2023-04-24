@@ -1,6 +1,8 @@
 Nalogo razvijalec zaključi tako, da pri svojih časih vpiše ocenjen čas do zaključka 0. Čas beleži z gumbi _Start_ _Stop_ na kartici naloge.
+
 ![image](https://user-images.githubusercontent.com/115535310/234057524-320b6a1c-6b46-4b63-b987-4ace5704bfbe.png)
 ![image](https://user-images.githubusercontent.com/115535310/234057589-e8aa0873-6f70-4891-bb07-36fd81e21e22.png)
+
 
 Alternativno lahko prikaže vse svoje čase na kartici s pritiskom na gumb _My times_.
 ![image](https://user-images.githubusercontent.com/115535310/234057747-085f77f3-9234-4dc1-a73f-58f2487f5b3d.png)
