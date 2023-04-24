@@ -21,5 +21,6 @@ Welcome to the G5 Scrum wiki!
 [Beleženje porabe časa](Beleženje%20porabe%20časa)\
 [Pregledovanje in spreminjanje časovnega poteka dela](Pregledovanje%20in%20spreminjanje%20časovnega%20poteka%20dela)\
 [Zaključevanje nalog](Zaključevanje%20nalog)\
-[Objavljanje na projektnem zidu](Objavljanje%20na%20projektnem%20zidu)
+[Objavljanje na projektnem zidu](Objavljanje%20na%20projektnem%20zidu)\
+[Vzdrževanje uporabniške dokumentacije](Vzdrževanje%20uporabniške%20dokumentacije)
 
