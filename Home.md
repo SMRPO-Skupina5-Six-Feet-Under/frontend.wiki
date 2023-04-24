@@ -9,6 +9,7 @@ Welcome to the G5 Scrum wiki!
 [Dodajanje uporabnikov](Dodajanje%20uporabnikov)\
 [Vzdrževanje uporabniških računov](Vzdrževanje%20uporabniških%20računov)\
 [Uporabniške zgodbe](Uporabniške%20zgodbe)\
+[Potrjevanje zgodb](Potrjevanje%20zgodb)\
 [Ocena časovne zahtevnosti](Ocena%20časovne%20zahtevnosti)\
 [Sprint](Sprint)\
 [Dodajanje zgodb v sprint](Dodajanje%20zgodb%20v%20sprint)\
