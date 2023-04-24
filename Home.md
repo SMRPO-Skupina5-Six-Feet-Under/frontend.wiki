@@ -18,6 +18,7 @@ Welcome to the G5 Scrum wiki!
 [Seznam nalog](Seznam%20nalog)\
 [Vzdrževanje obstoječih nalog](Vzdrževanje%20obstoječih%20nalog)\
 [Sprejemanje in zavračanje nalog](Sprejemanje%20in%20zavračanje%20nalog)\
+[Beleženje porabe časa](Beleženje%20porabe%20časa)\
 [Zaključevanje nalog](Zaključevanje%20nalog)\
 [Objavljanje na projektnem zidu](Objavljanje%20na%20projektnem%20zidu)
 
